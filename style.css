@@ -1,0 +1,172 @@
+/* Reset default margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Background */
+body {
+    background: #f4f4f4;
+}
+
+/* Navigation Bar */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    z-index: 1000;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+nav .logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #ff4c29;
+    border-radius: 5px;
+}
+
+/* Landing Section */
+.landing {
+    background: url('background.jpg') no-repeat center center/cover;
+    padding: 100px 50px 50px;
+    height: 100vh;
+    color: white;
+}
+
+.landing .content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.intro {
+    flex: 1;
+    max-width: 500px;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff4c29;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #e8431a;
+}
+
+.video-preview img {
+    width: 450px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    margin-top: 20px;
+}
+
+/* Login Form */
+.login-box {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    width: 300px;
+    color: black;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.login-box input:focus {
+    border-color: #ff4c29;
+    outline: none;
+    box-shadow: 0px 0px 5px #ff4c29;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #ff4c29;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #e8431a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .landing .content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .video-preview img {
+        width: 100%;
+        margin-top: 20px;
+    }
+    .login-box {
+        margin-top: 30px;
+    }
+}
